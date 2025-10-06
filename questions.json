@@ -1,0 +1,370 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    
+    {
+        "heading": "Rules of Congruence of Triangles",
+        "questions": [
+          {
+    "questionNo": "Q1",
+    "question": ["Which of the following can prove triangles congruent by SAS?"],
+    "options": [
+      {"text":"AB = DE, BC = EF, ∠B = ∠E"},
+      {"text":"∠A = ∠D, ∠B = ∠E, AB = DE"},
+      {"text":"AB = DE, AC = DF, ∠A = ∠D"},
+      {"text":"AB = DE, BC = EF, ∠C = ∠F"}
+   ],
+    "answer": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": ["If two triangles have angles 50°, 60°, and included side 5 cm, are they congruent by ASA?"],
+    "options": [
+      {"text":"Yes, if the included side is equal"},
+     {"text":"No, angles are not enough"},
+     {"text":"Only if sides are all equal"},
+     {"text":"No, 50° and 60° cannot be angles of a triangle."}
+  ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": "Q3",
+    "question": [
+      "In right-angled triangle △XYZ, ∠Y = 90°, and hypotenuse XZ = 10 cm.<br> In triangle △PQR, ∠Q = 90°, PR = 10 cm, and YZ = QR = 6 cm.<br> Can we say △XYZ ≅ △PQR?"
+    ],
+    "options": [
+      {"text":"Yes, by SSS"},
+      {"text":"Yes, by ASA"},
+      {"text":"Yes, by RHS"},
+      {"text":"No, insufficient information."}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": [
+      "In the figure below, triangle ABC and triangle PQR have:<br>AB = PQ = 5 cm, BC = QR = 6 cm,∠B = ∠Q = 70°<br>Which congruence rule proves that △ABC ≅ △PQR?"
+    ],
+    "options": [
+      {"text":"SSS"},
+      {"text":"SAS"},
+      {"text":"ASA"},
+      {"text":"AAS"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  }
+        ]
+
+    
+      },
+      {
+        "heading": "Similar Triangles",
+        "questions": [
+          {
+    "questionNo": 1,
+    "question": ["In triangle XYZ, angle X = 50°, angle Y = 70°, triangle ABC has angle A = 55°, angle B = 65°. Are the triangles similar?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Can't say." },
+      { "text": "Only if sides are equal." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Triangle ABC ~ triangle DEF. If AB = 20 cm, AC = 16 cm, DE = 5 cm, then DF = ?"],
+    "options": [
+      { "text": "7 cm" },
+      { "text": "10 cm" },
+      { "text": "6 cm" },
+      { "text": "4 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["In a right triangle, the hypotenuse is 13 cm and one side is 5 cm. The other side is ______ cm"],
+    "input": [""],
+    "answer": ["12"],
+    "image": "./assests/images/question/3.png"
+  },
+
+  {
+    "questionNo": 4,
+    "question": ["Which of the following triplets is a Pythagorean triple?"],
+    "options": [
+      { "text": "3, 4, 5" },
+      { "text": "5, 12, 15" },
+      { "text": "7, 8, 10" },
+      { "text": "6, 7, 9" }
+    ],
+    "answer": 0
+  }
+        ]
+                 
+      },
+      {
+        "heading": "Area and perimeter of Rectangle, Square and Triangle",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The perimeter of a rectangle is 60 cm. If the length is 18 cm, what is the width?"],
+    "options": [
+      { "text": "12 cm" },
+      { "text": "14 cm" },
+      { "text": "15 cm" },
+      { "text": "24 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["A rectangular garden is 35 m long and 20 m wide. What is the total length of fencing required to enclose it?"],
+    "options": [
+      { "text": "55 m" },
+      { "text": "70 m" },
+      { "text": "110 m" },
+      { "text": "140 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Find the area of the following triangle."],
+    "options": [
+      { "text": "112 m²" },
+      { "text": "40 m²" },
+      { "text": "80 m²" },
+      { "text": "120 m²" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["The perimeter of a triangle is 36 cm. Two sides are 12 cm and 9 cm. What is the third side?"],
+    "options": [
+      { "text": "13 cm" },
+      { "text": "14 cm" },
+      { "text": "15 cm" },
+      { "text": "16 cm" }
+    ],
+    "answer": 2
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Perimeter and Area of a Parallelogram and Trapezium",
+        "questions": [
+          {
+    "questionNo": 1,
+    "question": ["The perimeter of a parallelogram is equal to the perimeter of a square with side 18 cm. If one side of the parallelogram is 20 cm, find the other side."],
+    "options": [
+      { "text": "16 cm" },
+      { "text": "14 cm" },
+      { "text": "12 cm" },
+      { "text": "18 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the area of a parallelogram with base 10 cm and height 6 cm.<br>Area = ______ cm²"],
+    "input": [""],
+    "answer": ["60"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["The area of a trapezium is 180 cm², and the height is 6 cm. If one base is 20 cm, what is the other base?"],
+    "options": [
+      { "text": "30 cm" },
+      { "text": "40 cm" },
+      { "text": "35 cm" },
+      { "text": "25 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["The perimeter of a trapezium is 100 cm. Three of its sides are equal, and the fourth side is 40 cm. Find the length of each equal side.<br> Each of the equal sides = ______ cm"],
+    "input": [""],
+    "answer": ["20"]
+  }
+        ]
+                 
+      },
+      {
+      "heading": "Area and perimeter of Rhombus and Kite",
+      "questions": [
+        {
+    "questionNo": 1,
+    "question": ["Diagonals are 9.5 cm and 6.4 cm. Find the area."],
+    "options": [
+      { "text": "24.0 cm²" },
+      { "text": "24.5 cm²" },
+      { "text": "23.4 cm²" },
+      { "text": "30.4 cm²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["If the perimeter of a rhombus is 88 cm, then one side is ______ cm"],
+    "input": [""],
+    "answer": ["22"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["In a kite, if the perimeter is 48 cm and one pair of adjacent sides is 14 cm each, then the length of each of the other sides is ______ cm"],
+    "input": [""],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["If a kite has diagonals 18 cm and 10 cm, what is its area?"],
+    "options": [
+      { "text": "80 cm²" },
+      { "text": "40 cm²" },
+      { "text": "60 cm²" },
+      { "text": "90 cm²" }
+    ],
+    "answer": 3
+  }
+
+      ]
+
+
+    },
+      {
+        "heading": "Area and perimeter of composite shapes",
+        "questions": [
+          {
+    "questionNo": 1,
+    "question": ["A figure consists of a rectangle 8 cm × 6 cm and a square of side 6 cm joined at one side. What is the perimeter?"],
+    "options": [
+      { "text": "40 cm" },
+      { "text": "36 cm" },
+      { "text": "46 cm" },
+      { "text": "50 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["A parallelogram with base 8 cm and side 5 cm is joined to a rectangle (8 cm × 3 cm) along the base.<br>Perimeter = ______ cm"],
+    "input": [""],
+    "answer": ["32"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["A trapezium of area 65 cm² has a triangle of area 30 cm² removed. Find the remaining area."],
+    "options": [
+      { "text": "30 cm²" },
+      { "text": "35 cm²" },
+      { "text": "40 cm²" },
+      { "text": "45 cm²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A rectangle (length 13 cm, width 10 cm) has a parallelogram (base 7 cm, height 5 cm) cut out. What is left?"],
+    "options": [
+      { "text": "86 cm²" },
+      { "text": "75 cm²" },
+      { "text": "56 cm²" },
+      { "text": "95 cm²" }
+    ],
+    "answer": 3
+  }
+        ]
+
+                 
+      },
+      {
+        "heading": "Problem Solving by Substitution",
+        "questions": [
+          {
+    "questionNo": 1,
+    "question": ["If # = −, & = +, @ = ÷, and ^ = ×, then find the value of:<br>14 # 8 @ 4 & 3 ^ 2"],
+    "options": [
+      { "text": "10" },
+      { "text": "14" },
+      { "text": "18" },
+      { "text": "20" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["In a special code: 0 = x, 1 = y, 2 = z, 3 = p, 4 = q, 5 = r, 6 = s, 7 = t, 8 = u, 9 = v, 10 = 'yx'.<br>What is the value of: (zy + tt) − yx?"],
+    "options": [
+      { "text": "85" },
+      { "text": "86" },
+      { "text": "87" },
+      { "text": "88" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["If X = +, Y = −, Z = ×, and W = ÷, then what is the value of:<br>30 Z 2 W 3 X 8 Y 10"],
+    "options": [
+      { "text": "18" },
+      { "text": "19" },
+      { "text": "20" },
+      { "text": "21" }
+    ],
+    "answer": 0
+  }
+        ]
+                 
+      },
+      {
+        "heading": "Area and Perimeter Mixed Questions",
+        "questions": [
+          {
+    "questionNo": 1,
+    "question": ["A jogger runs around a rectangular park 80 m long and 50 m wide. If he completes 4 rounds, how far does he run?"],
+    "options": [
+      { "text": "1040 m" },
+      { "text": "1080 m" },
+      { "text": "1200 m" },
+      { "text": "1280 m" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["A farmer has a triangular land with a base 18 m and height 10 m. He grows wheat on the whole land. Each bag of seed covers 30 m². How many bags are required?"],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["A parallelogram-shaped field has a base 25 m and height 20 m. The farmer wants to plant flowers at $10 per m². Find the total cost."],
+    "options": [
+      { "text": "$5000" },
+      { "text": "$500" },
+      { "text": "$5200" },
+      { "text": "$400" }
+    ],
+    "answer": 0
+  }
+        ]
+
+                 
+      }
+  ]
+}
